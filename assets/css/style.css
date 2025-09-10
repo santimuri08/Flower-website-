@@ -1,0 +1,288 @@
+/**
+ * Timeless Boutiques - Main CSS Styles
+ */
+
+/* ---- General Styles ---- */
+:root {
+    --primary-color: #d81b60;
+    --secondary-color: #5d4037;
+    --accent-color: #f8bbd0;
+    --text-color: #333333;
+    --light-gray: #f5f5f5;
+    --medium-gray: #e0e0e0;
+    --dark-gray: #757575;
+    --success-color: #4caf50;
+    --warning-color: #ff9800;
+    --danger-color: #f44336;
+    --header-height: 80px;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: var(--text-color);
+    line-height: 1.6;
+    background-color: #ffffff;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 1rem;
+}
+
+a {
+    color: var(--primary-color);
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--secondary-color);
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: darken(var(--primary-color), 10%);
+    border-color: darken(var(--primary-color), 10%);
+}
+
+.text-primary {
+    color: var(--primary-color) !important;
+}
+
+.bg-primary {
+    background-color: var(--primary-color) !important;
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+/* ---- Top Bar ---- */
+.top-bar {
+    font-size: 0.875rem;
+    border-bottom: 1px solid var(--medium-gray);
+}
+
+/* ---- Header ---- */
+header {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+header .navbar {
+    padding: 0;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.9);
+    padding: 1rem;
+    font-weight: 500;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .nav-link:focus {
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.navbar-dark .navbar-nav .nav-link.active {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* ---- Hero Section ---- */
+.hero {
+    padding: 5rem 0;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+}
+
+/* ---- Product Cards ---- */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+/* ---- Category Cards ---- */
+.categories .card-img-top {
+    height: 150px;
+}
+
+/* ---- Product Detail ---- */
+.product-detail .quantity-btn {
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-detail .nav-tabs .nav-link {
+    color: var(--text-color);
+}
+
+.product-detail .nav-tabs .nav-link.active {
+    color: var(--primary-color);
+    border-color: var(--medium-gray) var(--medium-gray) #fff;
+}
+
+/* Star Rating System */
+.rating {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+}
+
+.rating input {
+    display: none;
+}
+
+.rating label {
+    cursor: pointer;
+    font-size: 1.5rem;
+    color: #ddd;
+    padding: 0 0.1em;
+}
+
+.rating input:checked ~ label,
+.rating label:hover,
+.rating input:checked + label:hover,
+.rating input:checked ~ label:hover,
+.rating label:hover ~ input:checked ~ label {
+    color: #ffc107;
+}
+
+/* ---- Shopping Cart ---- */
+.shopping-cart .quantity-input {
+    max-width: 60px;
+    text-align: center;
+}
+
+/* ---- Checkout Page ---- */
+.checkout .card-header {
+    font-weight: 600;
+}
+
+/* ---- Footer ---- */
+footer {
+    margin-top: auto;
+}
+
+footer a:hover {
+    color: var(--accent-color) !important;
+}
+
+/* ---- Newsletter Section ---- */
+.newsletter {
+    background-color: var(--primary-color);
+}
+
+/* ---- Special Offer Countdown ---- */
+.countdown-container {
+    display: flex;
+    justify-content: center;
+    margin: 2rem 0;
+}
+
+.countdown-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 0.5rem;
+    padding: 1rem;
+    border-radius: 5px;
+    background-color: var(--primary-color);
+    color: white;
+    min-width: 80px;
+}
+
+.countdown-value {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.countdown-label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+}
+
+/* ---- Account Pages ---- */
+.account-sidebar {
+    background-color: var(--light-gray);
+    padding: 1.5rem;
+    border-radius: 5px;
+}
+
+.account-sidebar .nav-link {
+    color: var(--text-color);
+    padding: 0.75rem 1rem;
+    border-radius: 5px;
+    margin-bottom: 0.5rem;
+}
+
+.account-sidebar .nav-link.active,
+.account-sidebar .nav-link:hover {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.account-sidebar .nav-link i {
+    margin-right: 0.5rem;
+}
+
+/* ---- Responsive Adjustments ---- */
+@media (max-width: 767.98px) {
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .navbar-collapse {
+        background-color: var(--primary-color);
+        padding: 1rem;
+    }
+    
+    .product-detail .product-img {
+        margin-bottom: 2rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+    
+    .hero {
+        padding: 3rem 0;
+    }
+    
+    .countdown-item {
+        min-width: 60px;
+        padding: 0.75rem;
+    }
+    
+    .countdown-value {
+        font-size: 1.25rem;
+    }
+}
